@@ -1,5 +1,11 @@
 # Videos To Watch
 
+- [AI made me doubt everything about programming by Felienne Hermans - DDD Europe 2026](https://www.youtube.com/watch?v=0-6-f94n_9M)
+- [Socio-technical Systems in the AI Era by Hila Fox - DDD Europe 2026](https://www.youtube.com/watch?v=5BFTtYKaRJs)
+- [The Curse of Unbounded Contexts: Using Domains as LLM Consumers by Chelsea Troy - DDD Europe 2026](https://www.youtube.com/watch?v=J6OZhCTVgHI)
+- [Opening Keynote by Eric Evans - DDD Europe 2026](https://www.youtube.com/watch?v=iZ2-Nzdsnb4)
+- [Architecture for Flow: Building Foundations for Continuous Change by Susanne Kaiser -DDD Europe 2026](https://www.youtube.com/watch?v=PYdShk0-ZdE)
+- [AI-Generated End-to-End API Tests by Cyrille Martraire and Olivier Penhoat - DDD Europe 2026](https://www.youtube.com/watch?v=UW6kaQ5bOoM)
 - [Unf*ck your mind: How to finally build something great again - Marin Niehues - NDC Oslo 2026](https://www.youtube.com/watch?v=HVkH8xMibR0)
 - [From Code to Intelligence: The Rise of the Full-Stack AI Engineer - Adam Stephensen - NDC Oslo 2026](https://www.youtube.com/watch?v=cxz9xw09oa0)
 - [Like Having an Intern? The Impact of LLMs on Software Engineering Careers -Tom Sellek & Netta Avnoon - NDC Toronto 2026](https://www.youtube.com/watch?v=QjetA7FyqI0)
