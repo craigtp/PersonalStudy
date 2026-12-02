@@ -1,13 +1,14 @@
 Currently Reading
 =================
-Title                |
--------------------- |
-Refactoring at Scale |
+Title                                  |
+-------------------------------------- |
+Building Resilient Distributed Systems |
 
 Books To Read
 =============
 Title                                                          |
 -------------------------------------------------------------- |
+Refactoring at Scale                                           |
 Patterns Of Distributed Systems                                |
 Enterprise Integration Patterns                                |
 Modern Software Engineering                                    |

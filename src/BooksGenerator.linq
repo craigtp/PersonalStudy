@@ -10,11 +10,12 @@ void Main()
 
 	var currentlyReading = new[]
 	{
-		new { Title = "Refactoring at Scale" }
+		new { Title = "Building Resilient Distributed Systems" }
 	};
 
 	var booksToRead = new[]
 	{
+		new { Title = "Refactoring at Scale" },
 		new { Title = "Patterns Of Distributed Systems" },
 		new { Title = "Enterprise Integration Patterns" },
 		new { Title = "Modern Software Engineering" },
