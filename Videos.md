@@ -3,6 +3,7 @@
 - [How SeatGeek Successfully Handles High Demand Ticket On-Sales](https://www.infoq.com/presentations/ticketing-system-virtual-waiting-room/)
 - [One-to-Many Products, One-to-Many Countries: Scaling Nubank to 127 Million Customers](https://www.infoq.com/presentations/nubank-scaling)
 - [Re-Skilling rather than De-Skilling - Michael Feathers - DDD Europe 2026](https://www.youtube.com/watch?v=MuJ4iDO9v7w)
+- [AI-Enabled ATDD/BDD (Ken Pugh)](https://www.youtube.com/live/x91TQvpHUSw)
 - [AI made me doubt everything about programming by Felienne Hermans - DDD Europe 2026](https://www.youtube.com/watch?v=0-6-f94n_9M)
 - [Socio-technical Systems in the AI Era by Hila Fox - DDD Europe 2026](https://www.youtube.com/watch?v=5BFTtYKaRJs)
 - [Opening Keynote by Eric Evans - DDD Europe 2026](https://www.youtube.com/watch?v=iZ2-Nzdsnb4)
