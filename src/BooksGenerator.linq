@@ -10,7 +10,7 @@ void Main()
 
 	var currentlyReading = new[]
 	{
-		new { Title = "Building Resilient Distributed Systems" }
+		new { Title = "Balancing Coupling In Software Design" }
 	};
 
 	var booksToRead = new[]
@@ -83,7 +83,8 @@ void Main()
 		new { Title = "Implementing Domain Driven Design", LastRead = DateTime.Parse("14 November 2024"), NotesTaken = true },
 		new { Title = "The Software Engineer's Guidebook", LastRead = DateTime.Parse("23 April 2025"), NotesTaken = false },
 		new { Title = "Domain Modeling Made Functional", LastRead = DateTime.Parse("09 May 2025"), NotesTaken = false  },
-		new { Title = "User Story Mapping", LastRead = DateTime.Parse("02 October 2025"), NotesTaken = false }
+		new { Title = "User Story Mapping", LastRead = DateTime.Parse("02 October 2025"), NotesTaken = false },
+		new { Title = "Building Resilient Distributed Systems", LastRead = DateTime.Parse("04 December 2026"), NotesTaken = false }
 	};
 
 	var booksMarkdown = new StringBuilder();

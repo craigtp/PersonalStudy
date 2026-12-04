@@ -1,8 +1,8 @@
 Currently Reading
 =================
-Title                                  |
--------------------------------------- |
-Building Resilient Distributed Systems |
+Title                                 |
+------------------------------------- |
+Balancing Coupling In Software Design |
 
 Books To Read
 =============
@@ -78,3 +78,4 @@ Implementing Domain Driven Design                                               
 The Software Engineer's Guidebook                                                                  | 23 April 2025     | No
 Domain Modeling Made Functional                                                                    | 09 May 2025       | No
 User Story Mapping                                                                                 | 02 October 2025   | No
+Building Resilient Distributed Systems                                                             | 04 December 2026  | No
